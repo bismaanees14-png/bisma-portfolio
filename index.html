@@ -1,0 +1,74 @@
+<!-- Bisma Anees Portfolio (Updated with Shama Graphic Studio Designs) -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bisma Anees — Graphic Designer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg1:#7b2ff7;
+      --bg2:#ff6a88;
+      --card: rgba(255,255,255,0.08);
+      --glass: rgba(255,255,255,0.06);
+      --accent: rgba(255,255,255,0.9);
+      --muted: rgba(255,255,255,0.8);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Inter,system-ui;
+      background: linear-gradient(135deg,var(--bg1),var(--bg2));
+      color:var(--accent);
+      padding:40px 20px;
+    }
+    .container{max-width:1100px;margin:0 auto}
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:32px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,rgba(255,255,255,0.15),rgba(255,255,255,0.06));display:flex;align-items:center;justify-content:center;font-weight:700}
+    .brand h1{margin:0;font-size:20px}
+    .brand p{margin:0;font-size:13px;opacity:0.95}
+    nav a{color:var(--accent);text-decoration:none;margin-left:18px;font-weight:600}
+    .portfolio-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+    .work{background:var(--glass);padding:12px;border-radius:12px;overflow:hidden}
+    .work img{width:100%;height:150px;object-fit:cover;border-radius:8px}
+    .work h4{margin:8px 0 4px 0;font-size:15px}
+    .work p{margin:0;font-size:13px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">BA</div>
+        <div>
+          <h1>Bisma Anees</h1>
+          <p>Graphic Designer — Logos • Social • Print</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section id="portfolio">
+      <h3>Selected Projects</h3>
+      <div class="portfolio-grid">
+        <div class="work">
+          <img src="https://via.placeholder.com/600x400.png?text=Logo+Design+1" alt="Logo design">
+          <h4>Brand Logo — Sunrise Cafe</h4>
+          <p>Logo + business card mockup</p>
+        </div>
+        <div class="work">
+          <img src="/mnt/data/A_digital_graphic_design_image_displays_a_branding.png" alt="Shama Graphic Studio Designs">
+          <h4>Shama Graphic Studio</h4>
+          <p>Logo, Social Media Post (50% Off), Business Card, Luxury Perfume Product Ad</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
